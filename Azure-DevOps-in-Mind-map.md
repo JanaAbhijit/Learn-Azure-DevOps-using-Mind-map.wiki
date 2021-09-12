@@ -1,4 +1,4 @@
-# Azure DevOps in Mind map - Abhijit Jana
+# Azure DevOps
 
 ##       Project Management         
                (Boards)
